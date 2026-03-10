@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.sqlite3
+.git/
+.venv/
+venv/
+env/
+node_modules/
+media/
+static/
+facturas_pdf/
